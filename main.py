@@ -1,11 +1,16 @@
 import os
 
-LINE = (
-    "Beyond, \"Hai Kuo Tian Kong\": at 2:47 the guitar solo still turns "
-    "the night drive home through Luanda into a road that forgives me, "
-    "so my thumb hits replay before the last chord can end."
+ENTRY = (
+    '"Midnight City" stayed on repeat because that bright synth arpeggio '
+    "at 0:42 feels like headlights streaking past on an empty highway at 2 a.m."
 )
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(LINE + "\n")
+
+def main() -> None:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(ENTRY + "\n")
+
+
+if __name__ == "__main__":
+    main()
